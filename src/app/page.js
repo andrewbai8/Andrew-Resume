@@ -4,22 +4,30 @@ export default function Home() {
 
       {/* HEADER */}
       <header className="bg-slate-900 text-white px-8 py-12">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-bold tracking-tight mb-2">Andrew Bai</h1>
-          <p className="text-slate-300 text-lg font-medium mb-4">
-            Information Systems · Junior · University of South Florida
-          </p>
-          <div className="flex flex-wrap gap-x-6 gap-y-1 text-slate-400 text-sm">
-            <a
-              href="tel:8132849833"
-              className="hover:text-white transition-colors"
-              aria-label="Call Andrew Bai"
-            >
-               (813) 284-9833
-            </a>
-
-            <span> andrewbai@usf.edu</span>
-            <span> Tampa, FL</span>
+        <div className="max-w-4xl mx-auto flex items-center gap-8">
+          {/* Profile Photo */}
+          <img
+            src="/andrew.jpg"
+            alt="Andrew Bai"
+            className="w-28 h-28 rounded-full object-cover object-top border-4 border-slate-600 shadow-lg flex-shrink-0"
+          />
+          {/* Name & Info */}
+          <div>
+            <h1 className="text-5xl font-bold tracking-tight mb-2">Andrew Bai</h1>
+            <p className="text-slate-300 text-lg font-medium mb-4">
+              Information Systems · Junior · University of South Florida
+            </p>
+            <div className="flex flex-wrap gap-x-6 gap-y-1 text-slate-400 text-sm">
+              <a
+                href="tel:8132849833"
+                className="hover:text-white transition-colors"
+                aria-label="Call Andrew Bai"
+              >
+                📞 (813) 284-9833
+              </a>
+              <span>✉️ andrewbai@usf.edu</span>
+              <span>📍 Tampa, FL</span>
+            </div>
           </div>
         </div>
       </header>
